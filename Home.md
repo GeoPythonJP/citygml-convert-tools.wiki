@@ -14,7 +14,6 @@ from - https://www.mlit.go.jp/plateau/learning/
         * [3D都市モデルのデータ変換マニュアル](https://github.com/Project-PLATEAU/Data-Conversion-Manual-for-3D-City-Model)
     * [G空間情報センター](https://www.geospatial.jp/ckan/dataset/plateau)
     * [GitHub](https://github.com/Project-PLATEAU)
-
 * [i－都市再生技術仕様（案）／i-UR Technical Materials](https://www.chisou.go.jp/tiiki/toshisaisei/itoshisaisei/iur/index.html)
 * [東京都デジタルツイン実現プロジェクト](https://info.tokyo-digitaltwin.metro.tokyo.lg.jp/)
     * [CityJSONに変換するcitygml-toolsの日本語マニュアル](https://github.com/tokyo-digitaltwin/citygml-tools)
@@ -22,17 +21,27 @@ from - https://www.mlit.go.jp/plateau/learning/
 * [スマートシティ官民連携プラットフォーム](https://www.mlit.go.jp/scpf/)
 * [CityGML](https://www.ogc.org/standards/citygml)
 * [CityJSON](https://www.cityjson.org/)
+* [FME](https://www.safe.com/fme/)
+
+####　CityGMLの解説
 * [CityGMLとCityJSONについての理解](https://tidacancan.medium.com/citygmlとcityjsonについて-アドベントカレンダー12月16日-84cde663c429)
 * [20150224_CityGRID製品概略](http://www.infoserve.co.jp/doc/UVMSystems/20150224_CityGRID%90%BB%95i%8AT%97%AA.pdf)
 
 ### 変換ツール
+
+#### Java
 * [citygml-osm](https://github.com/yuuhayashi/citygml-osm)
     * [citygml-osm wiki](https://github.com/yuuhayashi/citygml-osm/wiki/Transformation)
+
+#### C#
 * [PlateauCityGml](https://github.com/ksasao/PlateauCityGmlSharp)
+
+#### FME
 * [『PLATEAU』の都市3Dデータ形式CityGMLをFBXに変換してUnityで遊ぶ ](https://tatsuya1970.com/?p=15666)
 * [PLATEAUのCityGMLモデルを、FBXに変換する手順を世界一わかりやすく説明する](https://qiita.com/GaT39/items/9c69942200409c197de5)
-* [Plateau の 3D データから建物を個別にメッシュとして取り出す](https://zenn.dev/kymok/articles/ef33a801527372)
 
+### CityJSON (Java)
 * citygml4j - The Open Source Java API for CityGML
     * [citygml4j / citygml-tools](https://github.com/citygml4j/citygml-tools)
     * [citygml4j /citygml4j](https://github.com/citygml4j/citygml4j)
+* [Plateau の 3D データから建物を個別にメッシュとして取り出す](https://zenn.dev/kymok/articles/ef33a801527372)
